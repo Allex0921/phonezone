@@ -1,0 +1,24 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cupGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff5a5a"/>
+      <stop offset="100%" stop-color="#b31010"/>
+    </linearGradient>
+    <radialGradient id="glow4" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ff2b2b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ff2b2b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="100" cy="100" r="85" fill="url(#glow4)"/>
+
+  <path d="M50 108 C50 66 72 34 100 34 C128 34 150 66 150 108"
+        fill="none" stroke="#2a2a2a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M50 108 C50 66 72 34 100 34 C128 34 150 66 150 108"
+        fill="none" stroke="#3a3a3a" stroke-width="2"/>
+
+  <rect x="36" y="102" width="28" height="52" rx="14" fill="url(#cupGrad)"/>
+  <rect x="136" y="102" width="28" height="52" rx="14" fill="url(#cupGrad)"/>
+  <circle cx="50" cy="128" r="7" fill="#ffffff" opacity="0.5"/>
+  <circle cx="150" cy="128" r="7" fill="#ffffff" opacity="0.5"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="watchGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff4b4b"/>
+      <stop offset="100%" stop-color="#a30f0f"/>
+    </linearGradient>
+    <radialGradient id="glow6" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#ff2b2b" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#ff2b2b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <circle cx="100" cy="100" r="85" fill="url(#glow6)"/>
+
+  <rect x="86" y="18" width="28" height="26" rx="6" fill="#2a2a2a"/>
+  <rect x="86" y="156" width="28" height="26" rx="6" fill="#2a2a2a"/>
+
+  <rect x="64" y="58" width="72" height="84" rx="20" fill="#141414" stroke="#3a3a3a" stroke-width="2"/>
+  <rect x="72" y="66" width="56" height="68" rx="14" fill="url(#watchGrad)"/>
+
+  <circle cx="100" cy="100" r="20" fill="none" stroke="#ffffff" stroke-width="2.5" opacity="0.85"/>
+  <line x1="100" y1="100" x2="100" y2="86" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <line x1="100" y1="100" x2="110" y2="104" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <rect x="132" y="94" width="8" height="12" rx="2" fill="#2a2a2a"/>
+</svg>

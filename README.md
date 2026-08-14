@@ -1,4 +1,4 @@
-# RedHair Mobile — Tienda de Celulares y Accesorios
+# PhoneZone — Tienda de Celulares y Accesorios
 
 Proyecto SPA hecho con **React + JSX** (vistas), **CSS** (estilos) y **JavaScript** (lógica: manejo de eventos, estado del carrito, navegación).
 
